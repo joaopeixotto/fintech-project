@@ -1,0 +1,137 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+
+@font-face {
+  font-family: "Figtree";
+  src: url("../assets/fonts/figtree-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --color-fundo: #0f1219;
+  --color-trilho: #0b0e14;
+  --color-painel: #171b25;
+  --color-elevado: #222836;
+  --color-linha: #2b3242;
+  --color-texto: #eef1f7;
+  --color-suave: #a3adc2;
+  --color-destaque: #f4b740;
+  --color-destaque-forte: #ffc95c;
+  --color-receita: #4fd1a1;
+  --color-despesa: #ff8a80;
+  --ease-saida: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@layer base {
+  html { color-scheme: dark; }
+  body { background: var(--color-fundo); color: var(--color-texto); font-family: var(--font-sans); }
+  ::selection { background: var(--color-destaque); color: var(--color-trilho); }
+  :focus-visible { outline: 2px solid var(--color-destaque); outline-offset: 2px; }
+  h1, h2 { text-wrap: balance; }
+}
+
+@layer components {
+  .icone { width: 1.25rem; height: 1.25rem; flex: none; }
+  .painel { @apply rounded-2xl bg-painel p-5 sm:p-6; }
+  .titulo { @apply text-lg font-semibold tracking-tight; }
+
+  .botao {
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl px-4 font-semibold;
+    transition: transform 140ms var(--ease-saida), background-color 140ms ease;
+  }
+  .botao:active { transform: scale(0.97); }
+  .botao-primario { @apply bg-destaque text-trilho; }
+  .botao-secundario { @apply bg-elevado text-texto; }
+
+  /* Navegação lateral */
+  .nav-item {
+    @apply flex min-h-11 w-full cursor-pointer items-center gap-3 rounded-xl px-3 text-left font-medium text-suave;
+    transition: background-color 140ms ease, color 140ms ease;
+  }
+  .nav-item[aria-current="page"] { @apply bg-elevado text-texto; }
+
+  /*
+   * Menu com TRIÂNGULO INVISÍVEL (Bruce Tognazzini).
+   * Ao ir na diagonal do item até uma opção do submenu, o ponteiro passa por
+   * cima dos itens vizinhos. O ::before cobre esse caminho com um triângulo
+   * transparente que pertence ao submenu, então ele continua aberto.
+   *   ponta = meio do item que abriu o menu
+   *   base  = borda esquerda do submenu
+   */
+  .menu { position: relative; }
+  .submenu {
+    --vao: 1.25rem;        /* espaço entre o trilho e o submenu */
+    --alcance: 5.5rem;     /* quanto o triângulo avança sobre o item */
+    --ponta: 1.375rem;     /* metade da altura do item (2.75rem) */
+    position: absolute;
+    z-index: 30;
+    top: 0;
+    left: calc(100% + var(--vao));
+    width: 15rem;
+    visibility: hidden;
+    opacity: 0;
+    transform: scale(0.97);
+    transform-origin: left top;
+    /* atraso só para FECHAR: perdoa um pequeno desvio do ponteiro */
+    transition: opacity 120ms var(--ease-saida) 180ms, transform 120ms var(--ease-saida) 180ms, visibility 0s 300ms;
+  }
+  .submenu::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 100%;
+    width: calc(var(--vao) + var(--alcance));
+    height: 100%;
+    clip-path: polygon(0 var(--ponta), 100% 0, 100% 100%);
+  }
+  .menu:hover > .submenu,
+  .menu:focus-within > .submenu {
+    visibility: visible;
+    opacity: 1;
+    transform: scale(1);
+    transition-delay: 0s;
+    z-index: 40;
+  }
+  /* Para enxergar o triângulo: <body class="... mostrar-triangulo"> */
+  .mostrar-triangulo .submenu::before { background: rgb(244 183 64 / 0.28); }
+
+  .opcao {
+    @apply relative flex min-h-11 w-full cursor-pointer items-center gap-3 rounded-lg px-3 text-left text-texto;
+  }
+
+  /* Janelas (atributo popover, sem JavaScript) */
+  .janela {
+    @apply m-auto w-[min(30rem,calc(100vw-2rem))] max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-2xl border border-linha bg-painel p-6 text-texto;
+    opacity: 0;
+    transform: scale(0.96);
+    transition: opacity 180ms var(--ease-saida), transform 180ms var(--ease-saida), overlay 180ms allow-discrete, display 180ms allow-discrete;
+  }
+  .janela:popover-open { opacity: 1; transform: scale(1); }
+  @starting-style { .janela:popover-open { opacity: 0; transform: scale(0.96); } }
+  .janela::backdrop { background: rgb(5 7 11 / 0.72); }
+
+  .campo { @apply flex flex-col gap-1.5 text-sm font-medium text-suave; }
+  .campo > input, .campo > select {
+    @apply min-h-11 w-full min-w-0 rounded-xl border border-linha bg-fundo px-3 text-base text-texto placeholder:text-suave;
+    caret-color: var(--color-destaque);
+  }
+
+  .aviso { display: none; }
+  .aviso:target { display: flex; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nav-item:hover, .menu:hover > .nav-item { background: var(--color-elevado); color: var(--color-texto); }
+  .opcao:hover { background: var(--color-linha); }
+  .botao-primario:hover { background: var(--color-destaque-forte); }
+  .botao-secundario:hover { background: var(--color-linha); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .submenu, .janela, .botao { transform: none !important; transition-property: opacity, visibility, overlay, display; }
+}
+
+/* Com uma janela aberta, o submenu some */
+body:has(.janela:popover-open) .submenu { visibility: hidden; transition: none; }

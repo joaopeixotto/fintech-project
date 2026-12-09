@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1219">
+  <meta name="description" content="Fintech: painel de controle das finanças pessoais.">
+  <title>Fintech | Visão geral</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-dvh antialiased">
+  <svg class="hidden" aria-hidden="true">
+    <symbol id="i-house" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /> <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></symbol>
+    <symbol id="i-landmark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18v-7" /> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /> <path d="M14 18v-7" /> <path d="M18 18v-7" /> <path d="M3 22h18" /> <path d="M6 18v-7" /></symbol>
+    <symbol id="i-arrow-left-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3 4 7l4 4" /> <path d="M4 7h16" /> <path d="m16 21 4-4-4-4" /> <path d="M20 17H4" /></symbol>
+    <symbol id="i-credit-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2" /> <line x1="2" x2="22" y1="10" y2="10" /> <path d="M6 14h2" /></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="M12 5v14" /></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></symbol>
+    <symbol id="i-arrow-down-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7 10 10" /> <path d="M17 7v10H7" /></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" /> <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" /></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V7" /> <path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8" /> <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" /></symbol>
+  </svg>
+
+  <a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-destaque focus:px-4 focus:py-2 focus:text-trilho">Ir para o conteúdo</a>
+
+  <!-- Menu lateral (telas grandes) -->
+  <aside class="fixed inset-y-0 left-0 z-20 hidden w-56 flex-col gap-6 border-r border-linha bg-trilho p-4 lg:flex">
+    <p class="flex items-center gap-2.5 px-2 pt-1 text-xl font-bold tracking-tight">
+      <img src="assets/favicon.svg" alt="" width="32" height="32">Fintech
+    </p>
+    <nav aria-label="Principal">
+      <ul class="flex flex-col gap-1">
+        <li class="menu mb-3">
+          <button type="button" class="botao botao-primario w-full" aria-haspopup="true"><svg class="icone " aria-hidden="true"><use href="#i-plus"/></svg>Adicionar</button>
+          <ul class="submenu rounded-xl border border-linha bg-elevado p-1.5 shadow-2xl shadow-black/50">
+            <li><button type="button" class="opcao" popovertarget="nova-receita"><svg class="icone text-receita" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Receita</button></li>
+            <li><button type="button" class="opcao" popovertarget="nova-despesa"><svg class="icone text-despesa" aria-hidden="true"><use href="#i-arrow-down-right"/></svg>Despesa</button></li>
+            <li><button type="button" class="opcao" popovertarget="nova-meta"><svg class="icone " aria-hidden="true"><use href="#i-target"/></svg>Meta</button></li>
+            <li><button type="button" class="opcao" popovertarget="novo-cartao"><svg class="icone " aria-hidden="true"><use href="#i-credit-card"/></svg>Cartão</button></li>
+          </ul>
+        </li>
+        <li><a class="nav-item" href="#conteudo" aria-current="page"><svg class="icone " aria-hidden="true"><use href="#i-house"/></svg>Início</a></li>
+        <li class="menu">
+          <button type="button" class="nav-item" aria-haspopup="true"><svg class="icone " aria-hidden="true"><use href="#i-landmark"/></svg>Contas</button>
+          <ul class="submenu rounded-xl border border-linha bg-elevado p-1.5 shadow-2xl shadow-black/50">
+            <li><a class="opcao" href="#resumo"><svg class="icone " aria-hidden="true"><use href="#i-wallet"/></svg>Saldo das contas</a></li>
+            <li><a class="opcao" href="#compromissos"><svg class="icone " aria-hidden="true"><use href="#i-receipt"/></svg>Compromissos</a></li>
+            <li><button type="button" class="opcao" popovertarget="novo-cartao"><svg class="icone " aria-hidden="true"><use href="#i-credit-card"/></svg>Adicionar cartão</button></li>
+          </ul>
+        </li>
+        <li><a class="nav-item" href="#lancamentos"><svg class="icone " aria-hidden="true"><use href="#i-arrow-left-right"/></svg>Lançamentos</a></li>
+        <li><a class="nav-item" href="#metas"><svg class="icone " aria-hidden="true"><use href="#i-target"/></svg>Metas</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main id="conteudo" class="px-4 pb-28 pt-6 sm:px-6 lg:ml-56 lg:px-8 lg:pb-10 lg:pt-8">
+    <div class="mx-auto flex max-w-6xl flex-col gap-5">
+      <header class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h1 class="text-2xl font-bold tracking-tight sm:text-3xl">Visão geral</h1>
+        <p class="text-suave">Dezembro de 2026</p>
+      </header>
+
+      <section id="resumo" class="painel scroll-mt-6" aria-labelledby="resumo-titulo">
+        <div class="grid gap-6 md:grid-cols-[1.3fr_1fr_1fr] md:items-end">
+          <div>
+            <h2 id="resumo-titulo" class="text-suave">Saldo total</h2>
+            <p class="mt-1 text-5xl font-bold tracking-tight tabular-nums">R$ 100,00</p>
+          </div>
+          <div>
+            <p class="flex items-center gap-1.5 text-suave"><svg class="icone text-receita" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Receitas</p>
+            <p class="mt-1 text-2xl font-semibold tabular-nums text-receita">R$ 1.000,00</p>
+          </div>
+          <div>
+            <p class="flex items-center gap-1.5 text-suave"><svg class="icone text-despesa" aria-hidden="true"><use href="#i-arrow-down-right"/></svg>Despesas</p>
+            <p class="mt-1 text-2xl font-semibold tabular-nums text-despesa">R$ 900,00</p>
+          </div>
+        </div>
+        <div class="mt-6 h-2.5 overflow-hidden rounded-full bg-receita" aria-hidden="true"><div class="h-full w-[90%] bg-despesa"></div></div>
+        <p class="mt-2.5 text-sm text-suave">Você já usou <strong class="font-semibold text-texto">90%</strong> do que recebeu neste mês.</p>
+      </section>
+
+      <div class="grid gap-5 xl:grid-cols-[1.6fr_1fr]">
+        <section class="painel flex flex-col" aria-labelledby="fluxo-titulo">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h2 id="fluxo-titulo" class="titulo">Acumulado no mês</h2>
+            <ul class="flex gap-4 text-sm text-suave">
+              <li class="flex items-center gap-2"><span class="size-2.5 rounded-full bg-receita"></span>Receitas</li>
+              <li class="flex items-center gap-2"><span class="size-2.5 rounded-full bg-despesa"></span>Despesas</li>
+            </ul>
+          </div>
+          <div class="mt-5 grid grid-cols-[auto_1fr] gap-x-3 text-xs tabular-nums text-suave">
+            <div class="flex h-48 flex-col justify-between text-right" aria-hidden="true"><span>1.000</span><span>500</span><span>0</span></div>
+            <svg class="h-48 w-full overflow-visible" viewBox="0 0 700 200" preserveAspectRatio="none" role="img" aria-label="De 1 a 8 de dezembro: receitas em R$ 1.000 desde o dia 1; despesas sobem para R$ 600 no dia 2 e R$ 900 no dia 6.">
+              <path class="stroke-linha" d="M0 0H700M0 100H700M0 200H700" vector-effect="non-scaling-stroke" fill="none"/>
+              <path class="fill-despesa/10" d="M0 200H100V80H500V20H700V200Z"/>
+              <path class="fill-none stroke-receita stroke-[2.5]" d="M0 0H700" vector-effect="non-scaling-stroke"/>
+              <path class="fill-none stroke-despesa stroke-[2.5]" d="M0 200H100V80H500V20H700" vector-effect="non-scaling-stroke"/>
+            </svg>
+            <span></span>
+            <div class="mt-2 flex justify-between" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span></div>
+          </div>
+        </section>
+
+        <section class="painel" aria-labelledby="categorias-titulo">
+          <h2 id="categorias-titulo" class="titulo">Para onde foi</h2>
+          <ul class="mt-5 flex flex-col gap-5">
+            <li>
+              <div class="flex justify-between gap-3"><span>Moda</span><span class="tabular-nums text-suave">R$ 600,00 · 67%</span></div>
+              <div class="mt-2 h-2 rounded-full bg-elevado" aria-hidden="true"><div class="h-full w-[67%] rounded-full bg-despesa"></div></div>
+            </li>
+            <li>
+              <div class="flex justify-between gap-3"><span>Casa</span><span class="tabular-nums text-suave">R$ 300,00 · 33%</span></div>
+              <div class="mt-2 h-2 rounded-full bg-elevado" aria-hidden="true"><div class="h-full w-[33%] rounded-full bg-despesa"></div></div>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="grid items-start gap-5 xl:grid-cols-[1.6fr_1fr]">
+        <section id="lancamentos" class="painel scroll-mt-6" aria-labelledby="lanc-titulo">
+          <h2 id="lanc-titulo" class="titulo mb-4">Últimos lançamentos</h2>
+          <table class="block w-full text-left tabular-nums sm:table">
+            <thead class="sr-only text-sm text-suave sm:not-sr-only">
+              <tr><th scope="col" class="pb-3 pr-4 font-medium">Data</th><th scope="col" class="pb-3 pr-4 font-medium">Descrição</th><th scope="col" class="pb-3 pr-4 font-medium">Categoria</th><th scope="col" class="pb-3 pr-4 font-medium">Tipo</th><th scope="col" class="pb-3 text-right font-medium">Valor</th></tr>
+            </thead>
+            <tbody class="block sm:table-row-group">
+            <tr class="grid grid-cols-[1fr_auto] gap-x-3 border-t border-linha py-3 sm:table-row sm:py-0">
+              <td class="order-3 text-sm text-suave sm:py-3.5 sm:pr-4 sm:text-base"><time datetime="2026-12-06">06/12</time></td>
+              <td class="order-1 font-medium sm:py-3.5 sm:pr-4">Airfryer</td>
+              <td class="order-4 text-right text-sm text-suave sm:py-3.5 sm:pr-4 sm:text-left sm:text-base">Casa</td>
+              <td class="hidden text-suave sm:table-cell sm:py-3.5 sm:pr-4">Despesa</td>
+              <td class="order-2 whitespace-nowrap text-right font-semibold text-despesa sm:py-3.5">− R$ 300,00</td>
+            </tr>
+            <tr class="grid grid-cols-[1fr_auto] gap-x-3 border-t border-linha py-3 sm:table-row sm:py-0">
+              <td class="order-3 text-sm text-suave sm:py-3.5 sm:pr-4 sm:text-base"><time datetime="2026-12-02">02/12</time></td>
+              <td class="order-1 font-medium sm:py-3.5 sm:pr-4">Compras no shopping</td>
+              <td class="order-4 text-right text-sm text-suave sm:py-3.5 sm:pr-4 sm:text-left sm:text-base">Moda</td>
+              <td class="hidden text-suave sm:table-cell sm:py-3.5 sm:pr-4">Despesa</td>
+              <td class="order-2 whitespace-nowrap text-right font-semibold text-despesa sm:py-3.5">− R$ 600,00</td>
+            </tr>
+            <tr class="grid grid-cols-[1fr_auto] gap-x-3 border-t border-linha py-3 sm:table-row sm:py-0">
+              <td class="order-3 text-sm text-suave sm:py-3.5 sm:pr-4 sm:text-base"><time datetime="2026-12-01">01/12</time></td>
+              <td class="order-1 font-medium sm:py-3.5 sm:pr-4">Salário</td>
+              <td class="order-4 text-right text-sm text-suave sm:py-3.5 sm:pr-4 sm:text-left sm:text-base">Salário</td>
+              <td class="hidden text-suave sm:table-cell sm:py-3.5 sm:pr-4">Receita</td>
+              <td class="order-2 whitespace-nowrap text-right font-semibold text-receita sm:py-3.5">+ R$ 1.000,00</td>
+            </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <div class="flex flex-col gap-5">
+          <section id="metas" class="painel scroll-mt-6" aria-labelledby="metas-titulo">
+            <h2 id="metas-titulo" class="titulo">Metas</h2>
+            <div class="mt-4 flex justify-between gap-3"><span>Reserva de emergência</span><span class="tabular-nums text-suave">40%</span></div>
+            <progress class="mt-2 block h-2 w-full appearance-none overflow-hidden rounded-full bg-elevado [&::-moz-progress-bar]:bg-destaque [&::-webkit-progress-bar]:bg-elevado [&::-webkit-progress-value]:bg-destaque" value="40" max="100" aria-label="Reserva de emergência: 40%">40%</progress>
+            <p class="mt-2.5 text-sm tabular-nums text-suave">R$ 1.200,00 de R$ 3.000,00 · prazo em dez/2027</p>
+          </section>
+
+          <section id="compromissos" class="painel scroll-mt-6" aria-labelledby="comp-titulo">
+            <h2 id="comp-titulo" class="titulo">Compromissos</h2>
+            <ul class="mt-4 divide-y divide-linha">
+              <li class="flex items-center justify-between gap-3 pb-3">
+                <div><p>Parcela do notebook</p><p class="text-sm text-suave">Vence em 15/12 · R$ 250,00</p></div>
+                <span class="rounded-full bg-destaque/15 px-3 py-1 text-sm font-medium text-destaque">Pendente</span>
+              </li>
+              <li class="flex items-center justify-between gap-3 pt-3">
+                <div><p>Internet</p><p class="text-sm text-suave">Venceu em 05/12 · R$ 99,90</p></div>
+                <span class="rounded-full bg-receita/15 px-3 py-1 text-sm font-medium text-receita">Pago</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Navegação inferior (celular e tablet) -->
+  <nav aria-label="Principal no celular" class="fixed inset-x-0 bottom-0 z-20 border-t border-linha bg-trilho px-2 pb-[env(safe-area-inset-bottom)] lg:hidden">
+    <ul class="mx-auto grid max-w-md grid-cols-5 items-center py-2 text-xs font-medium text-suave">
+      <li><a class="flex min-h-12 flex-col items-center justify-center gap-1 text-texto" href="#conteudo" aria-current="page"><svg class="icone " aria-hidden="true"><use href="#i-house"/></svg>Início</a></li>
+      <li><a class="flex min-h-12 flex-col items-center justify-center gap-1" href="#lancamentos"><svg class="icone " aria-hidden="true"><use href="#i-arrow-left-right"/></svg>Extrato</a></li>
+      <li class="flex justify-center"><button type="button" class="botao botao-primario size-12 rounded-full px-0" popovertarget="adicionar" aria-label="Adicionar"><svg class="icone " aria-hidden="true"><use href="#i-plus"/></svg></button></li>
+      <li><a class="flex min-h-12 flex-col items-center justify-center gap-1" href="#metas"><svg class="icone " aria-hidden="true"><use href="#i-target"/></svg>Metas</a></li>
+      <li><a class="flex min-h-12 flex-col items-center justify-center gap-1" href="#compromissos"><svg class="icone " aria-hidden="true"><use href="#i-receipt"/></svg>A pagar</a></li>
+    </ul>
+  </nav>
+
+  <div id="adicionar" popover class="janela" role="dialog" aria-labelledby="adicionar-titulo">
+    <h2 id="adicionar-titulo" class="mb-3 text-xl font-semibold tracking-tight">Adicionar</h2>
+    <ul>
+            <li><button type="button" class="opcao" popovertarget="nova-receita"><svg class="icone text-receita" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Receita</button></li>
+            <li><button type="button" class="opcao" popovertarget="nova-despesa"><svg class="icone text-despesa" aria-hidden="true"><use href="#i-arrow-down-right"/></svg>Despesa</button></li>
+            <li><button type="button" class="opcao" popovertarget="nova-meta"><svg class="icone " aria-hidden="true"><use href="#i-target"/></svg>Meta</button></li>
+            <li><button type="button" class="opcao" popovertarget="novo-cartao"><svg class="icone " aria-hidden="true"><use href="#i-credit-card"/></svg>Cartão</button></li>
+    </ul>
+  </div>
+
+  <div id="nova-receita" popover class="janela" role="dialog" aria-labelledby="nova-receita-titulo">
+    <div class="mb-5 flex items-center justify-between gap-4">
+      <h2 id="nova-receita-titulo" class="text-xl font-semibold tracking-tight">Nova receita</h2>
+      <button type="button" class="botao botao-secundario w-11 px-0" popovertarget="nova-receita" popovertargetaction="hide" aria-label="Fechar"><svg class="icone " aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <form action="#aviso" method="get">
+      <div class="grid gap-4 sm:grid-cols-2">
+          <label class="campo ">Valor (R$)
+            <input type="number" name="valor" min="0.01" step="0.01" inputmode="decimal" placeholder="0,00" required>
+          </label>
+          <label class="campo ">Data
+            <input type="date" name="data" required>
+          </label>
+          <label class="campo sm:col-span-2">Descrição
+            <input type="text" name="descricao" maxlength="50" required>
+          </label>
+          <label class="campo ">Fonte
+            <input type="text" name="fonte" required>
+          </label>
+          <label class="campo ">Categoria
+            <select name="categoria" required><option value="">Selecione</option><option>Salário</option><option>Renda extra</option><option>Rendimentos</option></select>
+          </label>
+          <label class="campo ">Conta
+            <select name="conta" required><option value="">Selecione</option><option>Conta corrente</option><option>Poupança</option><option>Carteira</option></select>
+          </label>
+      </div>
+      <div class="mt-6 flex justify-end gap-3">
+        <button type="button" class="botao botao-secundario" popovertarget="nova-receita" popovertargetaction="hide">Descartar</button>
+        <button type="submit" class="botao botao-primario">Salvar</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="nova-despesa" popover class="janela" role="dialog" aria-labelledby="nova-despesa-titulo">
+    <div class="mb-5 flex items-center justify-between gap-4">
+      <h2 id="nova-despesa-titulo" class="text-xl font-semibold tracking-tight">Nova despesa</h2>
+      <button type="button" class="botao botao-secundario w-11 px-0" popovertarget="nova-despesa" popovertargetaction="hide" aria-label="Fechar"><svg class="icone " aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <form action="#aviso" method="get">
+      <div class="grid gap-4 sm:grid-cols-2">
+          <label class="campo ">Valor (R$)
+            <input type="number" name="valor" min="0.01" step="0.01" inputmode="decimal" placeholder="0,00" required>
+          </label>
+          <label class="campo ">Data
+            <input type="date" name="data" required>
+          </label>
+          <label class="campo sm:col-span-2">Descrição
+            <input type="text" name="descricao" maxlength="50" required>
+          </label>
+          <label class="campo ">Fonte
+            <input type="text" name="fonte" required>
+          </label>
+          <label class="campo ">Categoria
+            <select name="categoria" required><option value="">Selecione</option><option>Casa</option><option>Moda</option><option>Alimentação</option><option>Transporte</option><option>Saúde</option></select>
+          </label>
+          <label class="campo ">Conta
+            <select name="conta" required><option value="">Selecione</option><option>Conta corrente</option><option>Poupança</option><option>Carteira</option></select>
+          </label>
+          <label class="campo ">Tipo de despesa
+            <select name="tipo" required><option value="">Selecione</option><option>Fixa</option><option>Variável</option></select>
+          </label>
+      </div>
+      <div class="mt-6 flex justify-end gap-3">
+        <button type="button" class="botao botao-secundario" popovertarget="nova-despesa" popovertargetaction="hide">Descartar</button>
+        <button type="submit" class="botao botao-primario">Salvar</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="nova-meta" popover class="janela" role="dialog" aria-labelledby="nova-meta-titulo">
+    <div class="mb-5 flex items-center justify-between gap-4">
+      <h2 id="nova-meta-titulo" class="text-xl font-semibold tracking-tight">Nova meta</h2>
+      <button type="button" class="botao botao-secundario w-11 px-0" popovertarget="nova-meta" popovertargetaction="hide" aria-label="Fechar"><svg class="icone " aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <form action="#aviso" method="get">
+      <div class="grid gap-4 sm:grid-cols-2">
+          <label class="campo sm:col-span-2">Nome da meta
+            <input type="text" name="nome" maxlength="50" required>
+          </label>
+          <label class="campo ">Valor desejado (R$)
+            <input type="number" name="valor" min="0.01" step="0.01" required>
+          </label>
+          <label class="campo ">Prazo
+            <input type="date" name="data" required>
+          </label>
+      </div>
+      <div class="mt-6 flex justify-end gap-3">
+        <button type="button" class="botao botao-secundario" popovertarget="nova-meta" popovertargetaction="hide">Descartar</button>
+        <button type="submit" class="botao botao-primario">Salvar</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="novo-cartao" popover class="janela" role="dialog" aria-labelledby="novo-cartao-titulo">
+    <div class="mb-5 flex items-center justify-between gap-4">
+      <h2 id="novo-cartao-titulo" class="text-xl font-semibold tracking-tight">Novo cartão</h2>
+      <button type="button" class="botao botao-secundario w-11 px-0" popovertarget="novo-cartao" popovertargetaction="hide" aria-label="Fechar"><svg class="icone " aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <form action="#aviso" method="get">
+      <div class="grid gap-4 sm:grid-cols-2">
+          <label class="campo sm:col-span-2">Número do cartão
+            <input type="text" name="numero" inputmode="numeric" autocomplete="off" placeholder="0000 0000 0000 0000" required>
+          </label>
+          <label class="campo ">Apelido
+            <input type="text" name="apelido" required>
+          </label>
+          <label class="campo ">Validade
+            <input type="month" name="validade" required>
+          </label>
+      </div>
+      <div class="mt-6 flex justify-end gap-3">
+        <button type="button" class="botao botao-secundario" popovertarget="novo-cartao" popovertargetaction="hide">Descartar</button>
+        <button type="submit" class="botao botao-primario">Salvar</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="aviso" class="aviso fixed inset-x-4 bottom-24 z-30 mx-auto max-w-md items-center justify-between gap-3 rounded-xl border border-linha bg-elevado p-4 shadow-2xl shadow-black/50 lg:bottom-6" role="status">
+    <p>Protótipo: os dados ainda não são gravados.</p>
+    <a class="botao botao-secundario" href="#conteudo">Fechar</a>
+  </div>
+</body>
+</html>
