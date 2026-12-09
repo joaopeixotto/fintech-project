@@ -25,7 +25,7 @@
 }
 
 @layer base {
-  html { color-scheme: dark; }
+  html { color-scheme: dark; scrollbar-gutter: stable; }
   body { background: var(--color-fundo); color: var(--color-texto); font-family: var(--font-sans); }
   ::selection { background: var(--color-destaque); color: var(--color-trilho); }
   :focus-visible { outline: 2px solid var(--color-destaque); outline-offset: 2px; }
@@ -110,7 +110,12 @@
   }
   .janela:popover-open { opacity: 1; transform: scale(1); }
   @starting-style { .janela:popover-open { opacity: 0; transform: scale(0.96); } }
-  .janela::backdrop { background: rgb(5 7 11 / 0.72); }
+  .janela { overscroll-behavior: contain; }
+  .janela::backdrop {
+    background: rgb(5 7 11 / 0.55);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
 
   .campo { @apply flex flex-col gap-1.5 text-sm font-medium text-suave; }
   .campo > input, .campo > select {
@@ -135,3 +140,6 @@
 
 /* Com uma janela aberta, o submenu some */
 body:has(.janela:popover-open) .submenu { visibility: hidden; transition: none; }
+
+/* Janela aberta: a página de trás fica parada (sem rolagem) */
+html:has(.janela:popover-open) { overflow: hidden; }
