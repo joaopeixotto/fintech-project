@@ -65,19 +65,13 @@
       </header>
 
       <section id="resumo" class="painel scroll-mt-6" aria-labelledby="resumo-titulo">
-        <div class="grid gap-6 md:grid-cols-[1.3fr_1fr_1fr] md:items-end">
-          <div>
-            <h2 id="resumo-titulo" class="text-suave">Saldo total</h2>
-            <p class="mt-1 text-5xl font-bold tracking-tight tabular-nums">R$ 100,00</p>
-          </div>
-          <div>
-            <p class="flex items-center gap-1.5 text-suave"><svg class="icone text-receita" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Receitas</p>
-            <p class="mt-1 text-2xl font-semibold tabular-nums text-receita">R$ 1.000,00</p>
-          </div>
-          <div>
-            <p class="flex items-center gap-1.5 text-suave"><svg class="icone text-despesa" aria-hidden="true"><use href="#i-arrow-down-right"/></svg>Despesas</p>
-            <p class="mt-1 text-2xl font-semibold tabular-nums text-despesa">R$ 900,00</p>
-          </div>
+        <div class="grid gap-x-6 gap-y-5 md:grid-flow-col md:grid-cols-[1.3fr_1fr_1fr] md:grid-rows-[auto_auto] md:gap-y-1.5 md:items-baseline">
+          <h2 id="resumo-titulo" class="flex items-center gap-1.5 text-suave"><svg class="icone " aria-hidden="true"><use href="#i-wallet"/></svg>Saldo total</h2>
+          <p class="text-5xl font-bold leading-none tracking-tight tabular-nums">R$ 100,00</p>
+          <p class="flex items-center gap-1.5 text-suave"><svg class="icone text-receita" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Receitas</p>
+          <p class="text-2xl font-semibold leading-none tabular-nums text-receita">R$ 1.000,00</p>
+          <p class="flex items-center gap-1.5 text-suave"><svg class="icone text-despesa" aria-hidden="true"><use href="#i-arrow-down-right"/></svg>Despesas</p>
+          <p class="text-2xl font-semibold leading-none tabular-nums text-despesa">R$ 900,00</p>
         </div>
         <div class="mt-6 h-2.5 overflow-hidden rounded-full bg-receita" aria-hidden="true"><div class="h-full w-[90%] bg-despesa"></div></div>
         <p class="mt-2.5 text-sm text-suave">Você já usou <strong class="font-semibold text-texto">90%</strong> do que recebeu neste mês.</p>
@@ -93,19 +87,33 @@
             </ul>
           </div>
           <div class="mt-5 grid grid-cols-[auto_1fr] gap-x-3 text-xs tabular-nums text-suave">
-            <div class="flex h-48 flex-col justify-between text-right" aria-hidden="true"><span>1.000</span><span>500</span><span>0</span></div>
-            <svg class="h-48 w-full overflow-visible" viewBox="0 0 700 200" preserveAspectRatio="none" role="img" aria-label="De 1 a 8 de dezembro: receitas em R$ 1.000 desde o dia 1; despesas sobem para R$ 600 no dia 2 e R$ 900 no dia 6.">
-              <path class="stroke-linha" d="M0 0H700M0 100H700M0 200H700" vector-effect="non-scaling-stroke" fill="none"/>
-              <path class="fill-despesa/10" d="M0 200H100V80H500V20H700V200Z"/>
-              <path class="fill-none stroke-receita stroke-[2.5]" d="M0 0H700" vector-effect="non-scaling-stroke"/>
-              <path class="fill-none stroke-despesa stroke-[2.5]" d="M0 200H100V80H500V20H700" vector-effect="non-scaling-stroke"/>
-            </svg>
-            <span></span>
-            <div class="mt-2 flex justify-between" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span></div>
+            <div class="relative h-48 w-9" aria-hidden="true">
+              <span class="absolute right-0 top-0 -translate-y-1/2">1.000</span>
+              <span class="absolute right-0 top-1/2 -translate-y-1/2">500</span>
+              <span class="absolute right-0 top-full -translate-y-1/2">0</span>
+            </div>
+            <div class="mx-3">
+              <svg class="h-48 w-full overflow-visible" viewBox="0 0 700 200" preserveAspectRatio="none" role="img" aria-label="De 1 a 8 de dezembro: receitas em R$ 1.000 desde o dia 1; despesas sobem para R$ 600 no dia 2 e R$ 900 no dia 6.">
+                <path class="stroke-linha" d="M0 0H700M0 100H700M0 200H700" vector-effect="non-scaling-stroke" fill="none"/>
+                <path class="fill-despesa/10" d="M0 200H100V80H500V20H700V200Z"/>
+                <path class="fill-none stroke-receita stroke-[2.5]" d="M0 0H700" vector-effect="non-scaling-stroke"/>
+                <path class="fill-none stroke-despesa stroke-[2.5]" d="M0 200H100V80H500V20H700" vector-effect="non-scaling-stroke"/>
+              </svg>
+              <div class="relative mt-2 h-4" aria-hidden="true">
+                <span class="absolute top-0 -translate-x-1/2" style="left:0.0%">01</span>
+                <span class="absolute top-0 -translate-x-1/2" style="left:14.2857%">02</span>
+                <span class="absolute top-0 -translate-x-1/2" style="left:28.5714%">03</span>
+                <span class="absolute top-0 -translate-x-1/2" style="left:42.8571%">04</span>
+                <span class="absolute top-0 -translate-x-1/2" style="left:57.1429%">05</span>
+                <span class="absolute top-0 -translate-x-1/2" style="left:71.4286%">06</span>
+                <span class="absolute top-0 -translate-x-1/2" style="left:85.7143%">07</span>
+                <span class="absolute top-0 -translate-x-1/2" style="left:100.0%">08</span>
+              </div>
+            </div>
           </div>
         </section>
 
-        <section class="painel" aria-labelledby="categorias-titulo">
+        <section class="painel flex flex-col" aria-labelledby="categorias-titulo">
           <h2 id="categorias-titulo" class="titulo">Para onde foi</h2>
           <ul class="mt-5 flex flex-col gap-5">
             <li>
@@ -117,17 +125,17 @@
               <div class="mt-2 h-2 rounded-full bg-elevado" aria-hidden="true"><div class="h-full w-[33%] rounded-full bg-despesa"></div></div>
             </li>
           </ul>
+          <p class="mt-auto flex justify-between gap-3 border-t border-linha pt-4 font-semibold"><span>Total de despesas</span><span class="tabular-nums">R$ 900,00</span></p>
         </section>
       </div>
 
-      <div class="grid items-start gap-5 xl:grid-cols-[1.6fr_1fr]">
-        <section id="lancamentos" class="painel scroll-mt-6" aria-labelledby="lanc-titulo">
-          <h2 id="lanc-titulo" class="titulo mb-4">Últimos lançamentos</h2>
-          <table class="block w-full text-left tabular-nums sm:table">
-            <thead class="sr-only text-sm text-suave sm:not-sr-only">
-              <tr><th scope="col" class="pb-3 pr-4 font-medium">Data</th><th scope="col" class="pb-3 pr-4 font-medium">Descrição</th><th scope="col" class="pb-3 pr-4 font-medium">Categoria</th><th scope="col" class="pb-3 pr-4 font-medium">Tipo</th><th scope="col" class="pb-3 text-right font-medium">Valor</th></tr>
-            </thead>
-            <tbody class="block sm:table-row-group">
+      <section id="lancamentos" class="painel scroll-mt-6" aria-labelledby="lanc-titulo">
+        <h2 id="lanc-titulo" class="titulo mb-4">Últimos lançamentos</h2>
+        <table class="block w-full text-left tabular-nums sm:table">
+          <thead class="sr-only text-sm text-suave sm:not-sr-only">
+            <tr><th scope="col" class="pb-3 pr-4 font-medium">Data</th><th scope="col" class="pb-3 pr-4 font-medium">Descrição</th><th scope="col" class="pb-3 pr-4 font-medium">Categoria</th><th scope="col" class="pb-3 pr-4 font-medium">Tipo</th><th scope="col" class="pb-3 text-right font-medium">Valor</th></tr>
+          </thead>
+          <tbody class="block sm:table-row-group">
             <tr class="grid grid-cols-[1fr_auto] gap-x-3 border-t border-linha py-3 sm:table-row sm:py-0">
               <td class="order-3 text-sm text-suave sm:py-3.5 sm:pr-4 sm:text-base"><time datetime="2026-12-06">06/12</time></td>
               <td class="order-1 font-medium sm:py-3.5 sm:pr-4">Airfryer</td>
@@ -149,32 +157,40 @@
               <td class="hidden text-suave sm:table-cell sm:py-3.5 sm:pr-4">Receita</td>
               <td class="order-2 whitespace-nowrap text-right font-semibold text-receita sm:py-3.5">+ R$ 1.000,00</td>
             </tr>
-            </tbody>
-          </table>
+          </tbody>
+        </table>
+      </section>
+
+      <div class="grid gap-5 md:grid-cols-2">
+        <section id="metas" class="painel scroll-mt-6" aria-labelledby="metas-titulo">
+          <h2 id="metas-titulo" class="titulo">Metas</h2>
+          <ul class="mt-4 divide-y divide-linha">
+            <li class="pb-4">
+              <div class="flex justify-between gap-3"><span>Reserva de emergência</span><span class="tabular-nums text-suave">40%</span></div>
+              <progress class="mt-2 block h-2 w-full appearance-none overflow-hidden rounded-full bg-elevado [&::-moz-progress-bar]:bg-destaque [&::-webkit-progress-bar]:bg-elevado [&::-webkit-progress-value]:bg-destaque" value="40" max="100" aria-label="Reserva de emergência: 40%">40%</progress>
+              <p class="mt-2.5 text-sm tabular-nums text-suave">R$ 1.200,00 de R$ 3.000,00 · prazo em dez/2027</p>
+            </li>
+            <li class="pt-4">
+              <div class="flex justify-between gap-3"><span>Viagem de férias</span><span class="tabular-nums text-suave">25%</span></div>
+              <progress class="mt-2 block h-2 w-full appearance-none overflow-hidden rounded-full bg-elevado [&::-moz-progress-bar]:bg-destaque [&::-webkit-progress-bar]:bg-elevado [&::-webkit-progress-value]:bg-destaque" value="25" max="100" aria-label="Viagem de férias: 25%">25%</progress>
+              <p class="mt-2.5 text-sm tabular-nums text-suave">R$ 1.500,00 de R$ 6.000,00 · prazo em jul/2027</p>
+            </li>
+          </ul>
         </section>
 
-        <div class="flex flex-col gap-5">
-          <section id="metas" class="painel scroll-mt-6" aria-labelledby="metas-titulo">
-            <h2 id="metas-titulo" class="titulo">Metas</h2>
-            <div class="mt-4 flex justify-between gap-3"><span>Reserva de emergência</span><span class="tabular-nums text-suave">40%</span></div>
-            <progress class="mt-2 block h-2 w-full appearance-none overflow-hidden rounded-full bg-elevado [&::-moz-progress-bar]:bg-destaque [&::-webkit-progress-bar]:bg-elevado [&::-webkit-progress-value]:bg-destaque" value="40" max="100" aria-label="Reserva de emergência: 40%">40%</progress>
-            <p class="mt-2.5 text-sm tabular-nums text-suave">R$ 1.200,00 de R$ 3.000,00 · prazo em dez/2027</p>
-          </section>
-
-          <section id="compromissos" class="painel scroll-mt-6" aria-labelledby="comp-titulo">
-            <h2 id="comp-titulo" class="titulo">Compromissos</h2>
-            <ul class="mt-4 divide-y divide-linha">
-              <li class="flex items-center justify-between gap-3 pb-3">
-                <div><p>Parcela do notebook</p><p class="text-sm text-suave">Vence em 15/12 · R$ 250,00</p></div>
-                <span class="rounded-full bg-destaque/15 px-3 py-1 text-sm font-medium text-destaque">Pendente</span>
-              </li>
-              <li class="flex items-center justify-between gap-3 pt-3">
-                <div><p>Internet</p><p class="text-sm text-suave">Venceu em 05/12 · R$ 99,90</p></div>
-                <span class="rounded-full bg-receita/15 px-3 py-1 text-sm font-medium text-receita">Pago</span>
-              </li>
-            </ul>
-          </section>
-        </div>
+        <section id="compromissos" class="painel scroll-mt-6" aria-labelledby="comp-titulo">
+          <h2 id="comp-titulo" class="titulo">Compromissos</h2>
+          <ul class="mt-4 divide-y divide-linha">
+            <li class="flex items-center justify-between gap-3 pb-4">
+              <div><p>Parcela do notebook</p><p class="mt-0.5 text-sm tabular-nums text-suave">Vence em 15/12 · R$ 250,00</p></div>
+              <span class="rounded-full bg-destaque/15 px-3 py-1 text-sm font-medium text-destaque">Pendente</span>
+            </li>
+            <li class="flex items-center justify-between gap-3 pt-4">
+              <div><p>Internet</p><p class="mt-0.5 text-sm tabular-nums text-suave">Venceu em 05/12 · R$ 99,90</p></div>
+              <span class="rounded-full bg-receita/15 px-3 py-1 text-sm font-medium text-receita">Pago</span>
+            </li>
+          </ul>
+        </section>
       </div>
     </div>
   </main>
@@ -222,7 +238,7 @@
           <label class="campo ">Categoria
             <select name="categoria" required><option value="">Selecione</option><option>Salário</option><option>Renda extra</option><option>Rendimentos</option></select>
           </label>
-          <label class="campo ">Conta
+          <label class="campo sm:col-span-2">Conta
             <select name="conta" required><option value="">Selecione</option><option>Conta corrente</option><option>Poupança</option><option>Carteira</option></select>
           </label>
       </div>
@@ -303,12 +319,16 @@
           <label class="campo sm:col-span-2">Número do cartão
             <input type="text" name="numero" inputmode="numeric" autocomplete="off" placeholder="0000 0000 0000 0000" required>
           </label>
-          <label class="campo ">Apelido
-            <input type="text" name="apelido" required>
+          <label class="campo sm:col-span-2">Apelido do cartão
+            <input type="text" name="apelido" maxlength="30" required>
           </label>
           <label class="campo ">Validade
             <input type="month" name="validade" required>
           </label>
+          <label class="campo ">Dia do vencimento da fatura
+            <input type="number" name="vencimento" min="1" max="31" step="1" inputmode="numeric" placeholder="Ex.: 10" required>
+          </label>
+          <p class="text-sm text-suave sm:col-span-2">O vencimento define em qual mês cada compra no cartão aparece nos seus lançamentos.</p>
       </div>
       <div class="mt-6 flex justify-end gap-3">
         <button type="button" class="botao botao-secundario" popovertarget="novo-cartao" popovertargetaction="hide">Descartar</button>
