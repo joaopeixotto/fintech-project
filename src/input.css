@@ -122,6 +122,45 @@
     backdrop-filter: blur(10px);
   }
 
+  /* Gráfico: marcador único que desliza de um dia para o outro (só CSS, via :has) */
+  .grafico { --f: 0; --y: 100%; }
+  .marcador { opacity: 0; transition: opacity 220ms var(--ease-saida); }
+  .grafico:has(.zonas > :is(:hover, :focus)) .marcador { opacity: 1; }
+  .marcador-linha, .ponto, .marcador-quadro {
+    position: absolute; left: calc(var(--f) * 100%);
+    transition: left 320ms var(--ease-saida), top 320ms var(--ease-saida), transform 320ms var(--ease-saida);
+  }
+  .marcador-linha { top: 0; bottom: 0; width: 1px; transform: translateX(-50%); background: color-mix(in srgb, var(--color-linha) 70%, transparent); }
+  .ponto {
+    width: 0.5rem; height: 0.5rem; border-radius: 9999px; transform: translate(-50%, -50%);
+    background: var(--c);
+    box-shadow: 0 0 0 1px var(--color-painel), 0 0 0 5px color-mix(in srgb, var(--c) 16%, transparent);
+  }
+  .ponto-receita { --c: var(--color-receita); top: 0; }
+  .ponto-despesa { --c: var(--color-despesa); top: var(--y); }
+  /* O quadro fica à direita da linha no começo e passa para a esquerda no fim, sem pulo */
+  .marcador-quadro {
+    top: 50%; display: grid; width: max-content; white-space: nowrap;
+    transform: translate(calc(0.75rem - var(--f) * (100% + 1.5rem)), -50%);
+  }
+  .marcador-dia { grid-area: 1 / 1; opacity: 0; transition: opacity 200ms var(--ease-saida); }
+  .grafico:has(.zonas > :nth-child(1):is(:hover, :focus)) { --f: 0.000000; --y: 100%; }
+  .grafico:has(.zonas > :nth-child(1):is(:hover, :focus)) .marcador-dia:nth-child(1) { opacity: 1; }
+  .grafico:has(.zonas > :nth-child(2):is(:hover, :focus)) { --f: 0.142857; --y: 40%; }
+  .grafico:has(.zonas > :nth-child(2):is(:hover, :focus)) .marcador-dia:nth-child(2) { opacity: 1; }
+  .grafico:has(.zonas > :nth-child(3):is(:hover, :focus)) { --f: 0.285714; --y: 40%; }
+  .grafico:has(.zonas > :nth-child(3):is(:hover, :focus)) .marcador-dia:nth-child(3) { opacity: 1; }
+  .grafico:has(.zonas > :nth-child(4):is(:hover, :focus)) { --f: 0.428571; --y: 40%; }
+  .grafico:has(.zonas > :nth-child(4):is(:hover, :focus)) .marcador-dia:nth-child(4) { opacity: 1; }
+  .grafico:has(.zonas > :nth-child(5):is(:hover, :focus)) { --f: 0.571429; --y: 40%; }
+  .grafico:has(.zonas > :nth-child(5):is(:hover, :focus)) .marcador-dia:nth-child(5) { opacity: 1; }
+  .grafico:has(.zonas > :nth-child(6):is(:hover, :focus)) { --f: 0.714286; --y: 10%; }
+  .grafico:has(.zonas > :nth-child(6):is(:hover, :focus)) .marcador-dia:nth-child(6) { opacity: 1; }
+  .grafico:has(.zonas > :nth-child(7):is(:hover, :focus)) { --f: 0.857143; --y: 10%; }
+  .grafico:has(.zonas > :nth-child(7):is(:hover, :focus)) .marcador-dia:nth-child(7) { opacity: 1; }
+  .grafico:has(.zonas > :nth-child(8):is(:hover, :focus)) { --f: 1.000000; --y: 10%; }
+  .grafico:has(.zonas > :nth-child(8):is(:hover, :focus)) .marcador-dia:nth-child(8) { opacity: 1; }
+
   .campo { @apply flex flex-col gap-1.5 text-sm font-medium text-suave; }
   .campo > input, .campo > select {
     @apply min-h-11 w-full min-w-0 rounded-xl border border-linha bg-fundo px-3 text-base text-texto placeholder:text-suave;
@@ -140,6 +179,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .marcador, .marcador * { transition: none !important; }
   .submenu, .janela, .botao { transform: none !important; transition-property: opacity, visibility, overlay, display; }
 }
 

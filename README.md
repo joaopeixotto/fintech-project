@@ -38,6 +38,10 @@ src/input.css       CSS fonte (Tailwind)
 assets/             fonte, logo (logo-axolote.svg) e favicon
 ```
 
+## Gráfico interativo
+
+Ao passar o mouse (ou focar com o teclado, ou tocar) em um dia do gráfico "Acumulado no mês", aparecem uma linha guia, uma bolinha em cada curva e um quadro com a data e os valores de receitas e despesas em reais. O marcador desliza suavemente de um dia para o outro e o quadro troca de lado sem pulo. É feito só com CSS (`:has()` e transições em `src/input.css`), sem JavaScript, e acompanha o tema e o modo escolhidos.
+
 ## Triângulo invisível
 
 Conceito associado a Bruce Tognazzini nos menus hierárquicos da Apple. Ao mover o ponteiro na diagonal, de um item do menu até uma opção do submenu, ele passa sobre os itens vizinhos. Uma área triangular transparente (da ponta, no item, até a borda do submenu) mantém o submenu aberto durante o trajeto.
