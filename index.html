@@ -102,18 +102,77 @@
               <span class="absolute right-0 top-full -translate-y-1/2">0</span>
             </div>
             <div class="mx-3">
-              <svg class="h-48 w-full overflow-visible" viewBox="0 0 700 200" preserveAspectRatio="none" role="img" aria-label="De 1 a 8 de dezembro: receitas em R$ 1.000 desde o dia 1; despesas sobem para R$ 600 no dia 2 e R$ 900 no dia 6.">
-                <defs>
-                  <linearGradient id="grad-despesa" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="var(--color-despesa)" stop-opacity="0.22"/>
-                    <stop offset="1" stop-color="var(--color-despesa)" stop-opacity="0"/>
-                  </linearGradient>
-                </defs>
-                <path class="stroke-linha" d="M0 0H700M0 100H700M0 200H700" stroke-dasharray="2 6" stroke-linecap="round" vector-effect="non-scaling-stroke" fill="none"/>
-                <path fill="url(#grad-despesa)" d="M0 200C33.3 160.0 66.7 80.0 100 80C133.3 80.0 166.7 80.0 200 80C233.3 80.0 266.7 80.0 300 80C333.3 80.0 366.7 80.0 400 80C433.3 80.0 466.7 20.0 500 20C533.3 20.0 566.7 20.0 600 20C633.3 20.0 666.7 20.0 700 20V200H0Z"/>
-                <path class="fill-none stroke-receita stroke-2" stroke-linecap="round" d="M0 0H700" vector-effect="non-scaling-stroke"/>
-                <path class="fill-none stroke-despesa stroke-2" stroke-linecap="round" stroke-linejoin="round" d="M0 200C33.3 160.0 66.7 80.0 100 80C133.3 80.0 166.7 80.0 200 80C233.3 80.0 266.7 80.0 300 80C333.3 80.0 366.7 80.0 400 80C433.3 80.0 466.7 20.0 500 20C533.3 20.0 566.7 20.0 600 20C633.3 20.0 666.7 20.0 700 20" vector-effect="non-scaling-stroke"/>
-              </svg>
+              <div class="grafico relative">
+                <svg class="h-48 w-full overflow-visible" viewBox="0 0 700 200" preserveAspectRatio="none" role="img" aria-label="De 1 a 8 de dezembro: receitas em R$ 1.000 desde o dia 1; despesas sobem para R$ 600 no dia 2 e R$ 900 no dia 6.">
+                  <defs>
+                    <linearGradient id="grad-despesa" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="var(--color-despesa)" stop-opacity="0.22"/>
+                      <stop offset="1" stop-color="var(--color-despesa)" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <path class="stroke-linha" d="M0 0H700M0 100H700M0 200H700" stroke-dasharray="2 6" stroke-linecap="round" vector-effect="non-scaling-stroke" fill="none"/>
+                  <path fill="url(#grad-despesa)" d="M0 200C33.3 160.0 66.7 80.0 100 80C133.3 80.0 166.7 80.0 200 80C233.3 80.0 266.7 80.0 300 80C333.3 80.0 366.7 80.0 400 80C433.3 80.0 466.7 20.0 500 20C533.3 20.0 566.7 20.0 600 20C633.3 20.0 666.7 20.0 700 20V200H0Z"/>
+                  <path class="fill-none stroke-receita stroke-2" stroke-linecap="round" d="M0 0H700" vector-effect="non-scaling-stroke"/>
+                  <path class="fill-none stroke-despesa stroke-2" stroke-linecap="round" stroke-linejoin="round" d="M0 200C33.3 160.0 66.7 80.0 100 80C133.3 80.0 166.7 80.0 200 80C233.3 80.0 266.7 80.0 300 80C333.3 80.0 366.7 80.0 400 80C433.3 80.0 466.7 20.0 500 20C533.3 20.0 566.7 20.0 600 20C633.3 20.0 666.7 20.0 700 20" vector-effect="non-scaling-stroke"/>
+                </svg>
+                <div class="zonas absolute inset-0">
+                  <div class="absolute inset-y-0 outline-none" style="left:0;width:7.1429%" tabindex="0" role="img" aria-label="Dia 01 de dezembro: receitas R$ 1.000,00, despesas R$ 0,00"></div>
+                  <div class="absolute inset-y-0 outline-none" style="left:7.1429%;width:14.2857%" tabindex="0" role="img" aria-label="Dia 02 de dezembro: receitas R$ 1.000,00, despesas R$ 600,00"></div>
+                  <div class="absolute inset-y-0 outline-none" style="left:21.4286%;width:14.2857%" tabindex="0" role="img" aria-label="Dia 03 de dezembro: receitas R$ 1.000,00, despesas R$ 600,00"></div>
+                  <div class="absolute inset-y-0 outline-none" style="left:35.7143%;width:14.2857%" tabindex="0" role="img" aria-label="Dia 04 de dezembro: receitas R$ 1.000,00, despesas R$ 600,00"></div>
+                  <div class="absolute inset-y-0 outline-none" style="left:50.0000%;width:14.2857%" tabindex="0" role="img" aria-label="Dia 05 de dezembro: receitas R$ 1.000,00, despesas R$ 600,00"></div>
+                  <div class="absolute inset-y-0 outline-none" style="left:64.2857%;width:14.2857%" tabindex="0" role="img" aria-label="Dia 06 de dezembro: receitas R$ 1.000,00, despesas R$ 900,00"></div>
+                  <div class="absolute inset-y-0 outline-none" style="left:78.5714%;width:14.2857%" tabindex="0" role="img" aria-label="Dia 07 de dezembro: receitas R$ 1.000,00, despesas R$ 900,00"></div>
+                  <div class="absolute inset-y-0 outline-none" style="right:0;width:7.1429%" tabindex="0" role="img" aria-label="Dia 08 de dezembro: receitas R$ 1.000,00, despesas R$ 900,00"></div>
+                </div>
+                <div class="marcador pointer-events-none absolute inset-0" aria-hidden="true">
+                  <span class="marcador-linha"></span>
+                  <span class="ponto ponto-receita"></span>
+                  <span class="ponto ponto-despesa"></span>
+                  <div class="marcador-quadro rounded-xl border border-linha bg-elevado px-3 py-2 text-xs shadow-xl shadow-black/40">
+                    <div class="marcador-dia">
+                      <p class="mb-1.5 font-semibold text-texto">01 de dezembro</p>
+                      <p class="flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-receita"></span>Receitas</span><span class="font-medium text-texto">R$ 1.000,00</span></p>
+                      <p class="mt-1 flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-despesa"></span>Despesas</span><span class="font-medium text-texto">R$ 0,00</span></p>
+                    </div>
+                    <div class="marcador-dia">
+                      <p class="mb-1.5 font-semibold text-texto">02 de dezembro</p>
+                      <p class="flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-receita"></span>Receitas</span><span class="font-medium text-texto">R$ 1.000,00</span></p>
+                      <p class="mt-1 flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-despesa"></span>Despesas</span><span class="font-medium text-texto">R$ 600,00</span></p>
+                    </div>
+                    <div class="marcador-dia">
+                      <p class="mb-1.5 font-semibold text-texto">03 de dezembro</p>
+                      <p class="flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-receita"></span>Receitas</span><span class="font-medium text-texto">R$ 1.000,00</span></p>
+                      <p class="mt-1 flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-despesa"></span>Despesas</span><span class="font-medium text-texto">R$ 600,00</span></p>
+                    </div>
+                    <div class="marcador-dia">
+                      <p class="mb-1.5 font-semibold text-texto">04 de dezembro</p>
+                      <p class="flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-receita"></span>Receitas</span><span class="font-medium text-texto">R$ 1.000,00</span></p>
+                      <p class="mt-1 flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-despesa"></span>Despesas</span><span class="font-medium text-texto">R$ 600,00</span></p>
+                    </div>
+                    <div class="marcador-dia">
+                      <p class="mb-1.5 font-semibold text-texto">05 de dezembro</p>
+                      <p class="flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-receita"></span>Receitas</span><span class="font-medium text-texto">R$ 1.000,00</span></p>
+                      <p class="mt-1 flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-despesa"></span>Despesas</span><span class="font-medium text-texto">R$ 600,00</span></p>
+                    </div>
+                    <div class="marcador-dia">
+                      <p class="mb-1.5 font-semibold text-texto">06 de dezembro</p>
+                      <p class="flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-receita"></span>Receitas</span><span class="font-medium text-texto">R$ 1.000,00</span></p>
+                      <p class="mt-1 flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-despesa"></span>Despesas</span><span class="font-medium text-texto">R$ 900,00</span></p>
+                    </div>
+                    <div class="marcador-dia">
+                      <p class="mb-1.5 font-semibold text-texto">07 de dezembro</p>
+                      <p class="flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-receita"></span>Receitas</span><span class="font-medium text-texto">R$ 1.000,00</span></p>
+                      <p class="mt-1 flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-despesa"></span>Despesas</span><span class="font-medium text-texto">R$ 900,00</span></p>
+                    </div>
+                    <div class="marcador-dia">
+                      <p class="mb-1.5 font-semibold text-texto">08 de dezembro</p>
+                      <p class="flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-receita"></span>Receitas</span><span class="font-medium text-texto">R$ 1.000,00</span></p>
+                      <p class="mt-1 flex items-center justify-between gap-4"><span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-despesa"></span>Despesas</span><span class="font-medium text-texto">R$ 900,00</span></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
               <div class="relative mt-2 h-4" aria-hidden="true">
                 <span class="absolute top-0 -translate-x-1/2" style="left:0.0%">01</span>
                 <span class="absolute top-0 -translate-x-1/2" style="left:14.2857%">02</span>
