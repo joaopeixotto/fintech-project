@@ -94,10 +94,16 @@
             </div>
             <div class="mx-3">
               <svg class="h-48 w-full overflow-visible" viewBox="0 0 700 200" preserveAspectRatio="none" role="img" aria-label="De 1 a 8 de dezembro: receitas em R$ 1.000 desde o dia 1; despesas sobem para R$ 600 no dia 2 e R$ 900 no dia 6.">
-                <path class="stroke-linha" d="M0 0H700M0 100H700M0 200H700" vector-effect="non-scaling-stroke" fill="none"/>
-                <path class="fill-despesa/10" d="M0 200H100V80H500V20H700V200Z"/>
-                <path class="fill-none stroke-receita stroke-[2.5]" d="M0 0H700" vector-effect="non-scaling-stroke"/>
-                <path class="fill-none stroke-despesa stroke-[2.5]" d="M0 200H100V80H500V20H700" vector-effect="non-scaling-stroke"/>
+                <defs>
+                  <linearGradient id="grad-despesa" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="var(--color-despesa)" stop-opacity="0.22"/>
+                    <stop offset="1" stop-color="var(--color-despesa)" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path class="stroke-linha" d="M0 0H700M0 100H700M0 200H700" stroke-dasharray="2 6" stroke-linecap="round" vector-effect="non-scaling-stroke" fill="none"/>
+                <path fill="url(#grad-despesa)" d="M0 200C33.3 160.0 66.7 80.0 100 80C133.3 80.0 166.7 80.0 200 80C233.3 80.0 266.7 80.0 300 80C333.3 80.0 366.7 80.0 400 80C433.3 80.0 466.7 20.0 500 20C533.3 20.0 566.7 20.0 600 20C633.3 20.0 666.7 20.0 700 20V200H0Z"/>
+                <path class="fill-none stroke-receita stroke-2" stroke-linecap="round" d="M0 0H700" vector-effect="non-scaling-stroke"/>
+                <path class="fill-none stroke-despesa stroke-2" stroke-linecap="round" stroke-linejoin="round" d="M0 200C33.3 160.0 66.7 80.0 100 80C133.3 80.0 166.7 80.0 200 80C233.3 80.0 266.7 80.0 300 80C333.3 80.0 366.7 80.0 400 80C433.3 80.0 466.7 20.0 500 20C533.3 20.0 566.7 20.0 600 20C633.3 20.0 666.7 20.0 700 20" vector-effect="non-scaling-stroke"/>
               </svg>
               <div class="relative mt-2 h-4" aria-hidden="true">
                 <span class="absolute top-0 -translate-x-1/2" style="left:0.0%">01</span>
