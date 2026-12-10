@@ -8,7 +8,7 @@ Painel de controle das finanças pessoais: saldo, receitas e despesas do mês, c
 
 ## Paleta
 
-Regra 60-30-10, com tons sóbrios: **azul ardósia** (60%: fundo, menu e painéis), **cinza gelo** (30%: textos, linhas e superfícies elevadas) e **azul gelo vivo** (10%: botão principal, foco e destaques). Verde e coral suaves ficam reservados a receitas e despesas. As cores estão em `src/input.css`, no bloco `@theme`.
+Regra 60-30-10, com tons sóbrios: **azul ardósia** (60%: fundo, menu e painéis), **cinza gelo** (30%: textos, linhas e superfícies elevadas) e **azul gelo vivo** (10%: botão principal, foco e destaques). Azul-petróleo claro (receitas) e pêssego (despesas) ficam reservados ao fluxo de dinheiro. As cores estão em `src/input.css`, no bloco `@theme`.
 
 ## Como abrir
 
