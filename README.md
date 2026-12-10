@@ -6,9 +6,18 @@ Painel de controle das finanças pessoais: saldo, receitas e despesas do mês, c
 
 **Luca** é uma referência ao *Last Universal Common Ancestor* (LUCA), o Último Ancestral Comum Universal: a origem de toda a vida na Terra, aqui usada como ponto de partida das finanças pessoais. O mascote é um axolote em traço grosso e arredondado, vetorizado em SVG (`assets/logo-axolote.svg`, usado no menu lateral, e `assets/favicon.svg`, o ícone da aba).
 
-## Paleta
+## Temas e modo claro/escuro
 
-Regra 60-30-10, com tons sóbrios: **azul ardósia** (60%: fundo, menu e painéis), **cinza gelo** (30%: textos, linhas e superfícies elevadas) e **azul gelo vivo** (10%: botão principal, foco e destaques). Azul-petróleo claro (receitas) e pêssego (despesas) ficam reservados ao fluxo de dinheiro. As cores estão em `src/input.css`, no bloco `@theme`.
+A tela **Aparência** (menu lateral, ou botão no topo no celular) troca o tema e o modo na hora, sem JavaScript:
+
+- **Modo:** Automático (segue o sistema), Claro ou Escuro.
+- **Tema:** Luca (padrão), Pulso (cinza gelo, azul ardósia e vermelho cereja), Arena (índigo noturno, pêssego claro e ciano elétrico) e Telha (ébano fosco, estuque claro e violeta neon).
+
+Todos seguem a regra 60-30-10: 60% cor principal, 30% secundária e 10% de impacto.
+
+Como funciona: a tela é a mesma página, mostrada com `:target` (`#aparencia`), então a escolha continua valendo ao voltar para a visão geral. Ela usa botões de rádio. O CSS lê qual está marcado com `:has()` e troca as variáveis de cor do tema; o modo muda o `color-scheme`, e cada cor é escrita como `light-dark(claro, escuro)`. Tudo está em `src/input.css`. Para criar um tema novo, copie um bloco `html:has(#tema-...:checked)`, ajuste as cores e adicione o cartão correspondente em `index.html`.
+
+Limitação: sem JavaScript não há onde guardar a escolha, então ao recarregar a página volta para Luca no modo escuro.
 
 ## Como abrir
 
