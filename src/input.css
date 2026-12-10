@@ -10,24 +10,29 @@
 
 @theme {
   --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
-  --color-fundo: #141a23;
-  --color-trilho: #10151d;
-  --color-painel: #1b2330;
-  --color-elevado: #263040;
-  --color-linha: #334055;
-  --color-texto: #e8edf3;
-  --color-suave: #98a6b9;
-  --color-destaque: #8fb4e3;
-  --color-destaque-forte: #a9c6ee;
-  --color-receita: #86bfd6;
-  --color-despesa: #e5b08c;
+  /* Tema padrão (Luca). Cada cor é light-dark(claro, escuro). */
+  --color-fundo: light-dark(#e8ecf2, #141a23);
+  --color-trilho: light-dark(#dde3eb, #10151d);
+  --color-painel: light-dark(#f6f8fb, #1b2330);
+  --color-elevado: light-dark(#e9eef4, #263040);
+  --color-linha: light-dark(#cfd7e2, #334055);
+  --color-texto: light-dark(#151c27, #e8edf3);
+  --color-suave: light-dark(#55637a, #98a6b9);
+  --color-destaque: light-dark(#3f74b8, #8fb4e3);
+  --color-destaque-forte: light-dark(#335f9c, #a9c6ee);
+  --color-destaque-texto: light-dark(#2d5d9f, #8fb4e3);
+  --color-sobre-destaque: light-dark(#ffffff, #10151d);
+  --color-receita: light-dark(#1f7392, #86bfd6);
+  --color-despesa: light-dark(#b3622c, #e5b08c);
   --ease-saida: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 @layer base {
   html { color-scheme: dark; scrollbar-gutter: stable; }
+  html:has(#modo-claro:checked) { color-scheme: light; }
+  html:has(#modo-auto:checked) { color-scheme: light dark; }
   body { background: var(--color-fundo); color: var(--color-texto); font-family: var(--font-sans); }
-  ::selection { background: var(--color-destaque); color: var(--color-trilho); }
+  ::selection { background: var(--color-destaque); color: var(--color-sobre-destaque); }
   :focus-visible { outline: 2px solid var(--color-destaque); outline-offset: 2px; }
   h1, h2 { text-wrap: balance; }
 }
@@ -42,7 +47,7 @@
     transition: transform 140ms var(--ease-saida), background-color 140ms ease;
   }
   .botao:active { transform: scale(0.97); }
-  .botao-primario { @apply bg-destaque text-trilho; }
+  .botao-primario { @apply bg-destaque text-sobre-destaque; }
   .botao-secundario { @apply bg-elevado text-texto; }
 
   /* Navegação lateral */
@@ -95,7 +100,7 @@
     z-index: 40;
   }
   /* Para enxergar o triângulo: <body class="... mostrar-triangulo"> */
-  .mostrar-triangulo .submenu::before { background: rgb(143 180 227 / 0.28); }
+  .mostrar-triangulo .submenu::before { background: color-mix(in srgb, var(--color-destaque) 28%, transparent); }
 
   .opcao {
     @apply relative flex min-h-11 w-full cursor-pointer items-center gap-3 rounded-lg px-3 text-left text-texto;
@@ -143,3 +148,72 @@ body:has(.janela:popover-open) .submenu { visibility: hidden; transition: none; 
 
 /* Janela aberta: a página de trás fica parada (sem rolagem) */
 html:has(.janela:popover-open) { overflow: hidden; }
+
+/*
+ * TEMAS (sem JavaScript)
+ * Os botões de rádio de #aparencia ficam marcados na própria página. O CSS lê
+ * o que está marcado com :has() e troca as variáveis de cor. O modo (claro,
+ * escuro ou automático) muda o color-scheme, e light-dark() escolhe a cor.
+ * O tema Luca é o padrão e está no @theme, no topo deste arquivo.
+ */
+@layer base {
+  /* Pulso: Cinza Gelo + Azul Ardósia + Vermelho Cereja */
+  html:has(#tema-pulso:checked) {
+    --color-fundo: light-dark(#e6e9ee, #1c2536);
+    --color-trilho: light-dark(#dadee5, #161d2b);
+    --color-painel: light-dark(#f5f6f9, #2a3547);
+    --color-elevado: light-dark(#e8ebf0, #364359);
+    --color-linha: light-dark(#cbd1db, #46556e);
+    --color-texto: light-dark(#1a2332, #e6e9ee);
+    --color-suave: light-dark(#556075, #a8b3c5);
+    --color-destaque: light-dark(#d91e40, #f0284a);
+    --color-destaque-forte: light-dark(#bf1737, #ff4d6a);
+    --color-destaque-texto: light-dark(#c41a3a, #ff6b85);
+    --color-sobre-destaque: #ffffff;
+    --color-receita: light-dark(#2f5f9e, #8fb0e0);
+    --color-despesa: light-dark(#b4284a, #ff8da1);
+  }
+  /* Arena: Índigo Noturno + Pêssego Claro + Ciano Elétrico */
+  html:has(#tema-arena:checked) {
+    --color-fundo: light-dark(#fff3ea, #1c1747);
+    --color-trilho: light-dark(#ffe6d3, #150f38);
+    --color-painel: light-dark(#fffaf6, #251f5a);
+    --color-elevado: light-dark(#ffe9da, #312a6e);
+    --color-linha: light-dark(#f0cdb3, #40387f);
+    --color-texto: light-dark(#1c1747, #ffefe4);
+    --color-suave: light-dark(#5f5792, #b8b0e6);
+    --color-destaque: #00d2ff;
+    --color-destaque-forte: light-dark(#33dcff, #4fe0ff);
+    --color-destaque-texto: light-dark(#006f94, #4fe0ff);
+    --color-sobre-destaque: #1c1747;
+    --color-receita: light-dark(#00718f, #7ee6ff);
+    --color-despesa: light-dark(#c0612b, #ffd2b3);
+  }
+  /* Telha: Ébano Fosco + Estuque Claro + Violeta Neon */
+  html:has(#tema-telha:checked) {
+    --color-fundo: light-dark(#efe8de, #1c1612);
+    --color-trilho: light-dark(#e3d9cc, #15100c);
+    --color-painel: light-dark(#f8f4ee, #2a211b);
+    --color-elevado: light-dark(#eae1d5, #382d25);
+    --color-linha: light-dark(#d3c6b4, #4b3d32);
+    --color-texto: light-dark(#1c1612, #e3d9cc);
+    --color-suave: light-dark(#6d6054, #a89c8d);
+    --color-destaque: #6f3cff;
+    --color-destaque-forte: light-dark(#5a2ae0, #8660ff);
+    --color-destaque-texto: light-dark(#5a2ae0, #ab92ff);
+    --color-sobre-destaque: #ffffff;
+    --color-receita: light-dark(#5b3fd1, #b6a2ff);
+    --color-despesa: light-dark(#b5502b, #e8946f);
+  }
+}
+
+/* Outra tela (sem JavaScript): #aparencia só aparece quando é o alvo do link.
+   Fora das camadas, para vencer as classes de display do Tailwind. */
+#aparencia { display: none; }
+#aparencia:target { display: flex; }
+main:has(#aparencia:target) #tela-visao { display: none; }
+
+@layer components {
+  body:has(#aparencia:target) .nav-item[aria-current="page"] { @apply bg-transparent text-suave; }
+  body:has(#aparencia:target) .nav-aparencia { @apply bg-elevado text-texto; }
+}
