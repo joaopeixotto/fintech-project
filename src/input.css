@@ -10,17 +10,17 @@
 
 @theme {
   --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
-  --color-fundo: #0f1219;
-  --color-trilho: #0b0e14;
-  --color-painel: #171b25;
-  --color-elevado: #222836;
-  --color-linha: #2b3242;
-  --color-texto: #eef1f7;
-  --color-suave: #a3adc2;
-  --color-destaque: #f4b740;
-  --color-destaque-forte: #ffc95c;
-  --color-receita: #4fd1a1;
-  --color-despesa: #ff8a80;
+  --color-fundo: #141a23;
+  --color-trilho: #10151d;
+  --color-painel: #1b2330;
+  --color-elevado: #263040;
+  --color-linha: #334055;
+  --color-texto: #e8edf3;
+  --color-suave: #98a6b9;
+  --color-destaque: #8fb4e3;
+  --color-destaque-forte: #a9c6ee;
+  --color-receita: #6cc4a1;
+  --color-despesa: #e8908a;
   --ease-saida: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
@@ -95,7 +95,7 @@
     z-index: 40;
   }
   /* Para enxergar o triângulo: <body class="... mostrar-triangulo"> */
-  .mostrar-triangulo .submenu::before { background: rgb(244 183 64 / 0.28); }
+  .mostrar-triangulo .submenu::before { background: rgb(143 180 227 / 0.28); }
 
   .opcao {
     @apply relative flex min-h-11 w-full cursor-pointer items-center gap-3 rounded-lg px-3 text-left text-texto;
@@ -112,7 +112,7 @@
   @starting-style { .janela:popover-open { opacity: 0; transform: scale(0.96); } }
   .janela { overscroll-behavior: contain; }
   .janela::backdrop {
-    background: rgb(5 7 11 / 0.55);
+    background: rgb(8 11 16 / 0.6);
     -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
   }

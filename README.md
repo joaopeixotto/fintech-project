@@ -6,6 +6,10 @@ Painel de controle das finanças pessoais: saldo, receitas e despesas do mês, c
 
 **Luca** é uma referência ao *Last Universal Common Ancestor* (LUCA), o Último Ancestral Comum Universal: a origem de toda a vida na Terra, aqui usada como ponto de partida das finanças pessoais. O mascote é um axolote em traço grosso e arredondado, vetorizado em SVG (`assets/logo-axolote.svg`, usado no menu lateral, e `assets/favicon.svg`, o ícone da aba).
 
+## Paleta
+
+Regra 60-30-10, com tons sóbrios: **azul ardósia** (60%: fundo, menu e painéis), **cinza gelo** (30%: textos, linhas e superfícies elevadas) e **azul gelo vivo** (10%: botão principal, foco e destaques). Verde e coral suaves ficam reservados a receitas e despesas. As cores estão em `src/input.css`, no bloco `@theme`.
+
 ## Como abrir
 
 Abra o arquivo `index.html` no navegador (Chrome, Edge, Firefox ou Safari atualizados). Não precisa instalar nada.
