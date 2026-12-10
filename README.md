@@ -1,6 +1,10 @@
-# Fintech Project
+# Luca
 
 Painel de controle das finanças pessoais: saldo, receitas e despesas do mês, categorias, lançamentos, metas e compromissos.
+
+## Marca
+
+**Luca** é uma referência ao *Last Universal Common Ancestor* (LUCA), o Último Ancestral Comum Universal: a origem de toda a vida na Terra, aqui usada como ponto de partida das finanças pessoais. O mascote é um axolote em traço grosso e arredondado, vetorizado em SVG (`assets/logo-axolote.svg`, usado no menu lateral, e `assets/favicon.svg`, o ícone da aba).
 
 ## Como abrir
 
@@ -18,7 +22,7 @@ Abra o arquivo `index.html` no navegador (Chrome, Edge, Firefox ou Safari atuali
 index.html          tela
 css/styles.css      CSS final (gerado)
 src/input.css       CSS fonte (Tailwind)
-assets/             fonte e ícone do site
+assets/             fonte, logo (logo-axolote.svg) e favicon
 ```
 
 ## Triângulo invisível
